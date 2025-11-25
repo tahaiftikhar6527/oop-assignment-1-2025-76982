@@ -1,0 +1,14 @@
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\bin\Debug\net9.0\TahaPowerToolApp.exe
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\bin\Debug\net9.0\TahaPowerToolApp.deps.json
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\bin\Debug\net9.0\TahaPowerToolApp.runtimeconfig.json
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\bin\Debug\net9.0\TahaPowerToolApp.dll
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\bin\Debug\net9.0\TahaPowerToolApp.pdb
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.AssemblyInfoInputs.cache
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.AssemblyInfo.cs
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.csproj.CoreCompileInputs.cache
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.dll
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\refint\TahaPowerToolApp.dll
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.pdb
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\TahaPowerToolApp.genruntimeconfig.cache
+D:\Freelance 2025\OOP\Taha\oop-assignment-1-2025-76982\TahaPowerToolApp\obj\Debug\net9.0\ref\TahaPowerToolApp.dll
